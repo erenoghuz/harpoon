@@ -4,7 +4,7 @@ English · [Türkçe](README.tr.md)
 
 A split-screen 3D racing game for one to four people that runs in your browser.
 
-**[Play it now in your browser](https://erenoghuz.github.io/harpoon/)** (you need a keyboard or a controller)
+<p align="center"><a href="https://erenoghuz.github.io/harpoon/"><img src="docs/play.png" width="240" alt="Play Harpoon in your browser"></a><br>You need a keyboard or a controller.</p>
 
 <p align="center"><img src="docs/oyun.webp" width="800" alt="Two-player race on the canyon track: cars smash into each other ahead, then the blue car jumps a gap while the red one falls in"></p>
 

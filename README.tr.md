@@ -4,7 +4,7 @@
 
 Tarayıcıda açılan, bir ile dört kişi arasında aynı ekranda oynanan 3D araba yarışı. Adı İngilizcede zıpkın demek.
 
-**[Tarayıcında hemen oyna](https://erenoghuz.github.io/harpoon/)** (klavye ya da oyun kolu gerekiyor)
+<p align="center"><a href="https://erenoghuz.github.io/harpoon/"><img src="docs/play.png" width="240" alt="Harpoon'u tarayıcında oyna"></a><br>Klavye ya da oyun kolu gerekiyor.</p>
 
 <p align="center"><img src="docs/oyun.webp" width="800" alt="Kanyon haritasında iki kişilik yarış: önde arabalar birbirine giriyor, sonra mavi araba uçurumun üstünden atlıyor, kırmızı araba düşüyor"></p>
 
