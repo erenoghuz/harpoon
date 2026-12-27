@@ -1,0 +1,5 @@
+# Kendi eklediğin müzik: telifli olabilir, depoya konmaz
+*.mp3
+
+# Düzenleme sırasında saklanan ara kopyalar
+kayit/
