@@ -75,6 +75,10 @@ Bunun için [Node.js](https://nodejs.org) gerekiyor, başka bir şey kurmuyorsun
 
 `node test/test.mjs` oyunu Chrome'da birkaç dakika kendi kendine oynatıyor ve eskisi gibi çalışıp çalışmadığına bakıyor. Oynanışı bilerek değiştirdiysen testin hata vermesi normal.
 
+## Nasıl yapıldı
+
+Fikir ve kararlar benim. Kodu ve bu sayfayı Anthropic'in yapay zekâsı Claude ile birlikte hazırladım.
+
 ## Lisans
 
 [MIT](LICENSE). İstediğin gibi kullan, değiştir, paylaş. Yalnızca lisans metnini yanında tut. Oyunun içinde yine MIT lisanslı [three.js](https://threejs.org) var, onun lisans notu `harpoon.html` dosyasında duruyor.

@@ -75,6 +75,10 @@ You need [Node.js](https://nodejs.org) for this, and nothing else to install.
 
 `node test/test.mjs` plays the game by itself in Chrome for a few minutes and checks that it still works the way it did. If you changed the gameplay on purpose, it's normal for the test to fail.
 
+## How it was made
+
+The idea and the decisions are mine. I made the code and this page together with Claude, Anthropic's AI.
+
 ## License
 
 [MIT](LICENSE). Use it, change it, share it. Just keep the license text with it. The game includes [three.js](https://threejs.org), which is also under the MIT license; its notice is inside `harpoon.html`.
