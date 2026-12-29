@@ -77,7 +77,7 @@ You need [Node.js](https://nodejs.org) for this, and nothing else to install.
 
 ## How it was made
 
-The idea and the decisions are mine. I made the code and this page together with Claude, Anthropic's AI.
+The idea and the decisions are mine. I made the code and this page together with Claude, Anthropic's AI. I also tested it myself.
 
 ## License
 

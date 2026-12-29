@@ -77,7 +77,7 @@ Bunun için [Node.js](https://nodejs.org) gerekiyor, başka bir şey kurmuyorsun
 
 ## Nasıl yapıldı
 
-Fikir ve kararlar benim. Kodu ve bu sayfayı Anthropic'in yapay zekâsı Claude ile birlikte hazırladım.
+Fikir ve kararlar benim. Kodu ve bu sayfayı Anthropic'in yapay zekâsı Claude ile birlikte hazırladım. Deneyip kontrol eden de benim.
 
 ## Lisans
 
